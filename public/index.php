@@ -1,4 +1,5 @@
 <?php
+ include '../app/configuracao.php'
  include '../app/libraries/Rota.php';
  include '../app/libraries/controller.php';
 ?>
@@ -7,7 +8,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Framework</title>
+    <title><?= APP_NAME ?></title>
+    <link rel="stylesheet" href="<?=URL?>/public/css/estilo.css"/>
 </head>
 <body>
     <?php
